@@ -1,0 +1,29 @@
+{
+  "broadcasterId": "",
+  "dataDir": "./data",
+  "timezone": "America/Los_Angeles",
+  "clipWindowDays": 30,
+  "durationMinSec": 12,
+  "durationMaxSec": 45,
+  "scoringWeights": {
+    "views": 0.4,
+    "recency": 0.4,
+    "duration": 0.2
+  },
+  "fallbackScheduleSlots": ["TUE 18:00", "THU 18:00"],
+  "defaultCTA": "ORIGIN weekly broadcast: watch link in bio",
+  "voiceRulesPath": "/Users/chanceneihouse/code-sandbox/pg/pg-canon/go-to-market-system.md",
+  "premiere": {
+    "projectPath": "/Users/chanceneihouse/Documents/Adobe/Premiere Pro/25.0/origin overlay.prproj",
+    "sequenceName": "",
+    "logoIntroSec": 1,
+    "exportPresetPath": "",
+    "textLayerName": ""
+  },
+  "s3": {
+    "bucket": "",
+    "publicBaseUrl": "",
+    "prefix": "origin"
+  },
+  "blackoutDates": []
+}
